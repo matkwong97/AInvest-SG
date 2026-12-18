@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-18T19:44:13+00:00",
+  "generated_at": "2026-12-18T23:39:43+00:00",
   "successful_refreshes": 17,
   "quotes": {
     "^GSPC": {
       "name": "S&P 500",
-      "price": 7297.23,
-      "change_pct": 3.27,
+      "price": 7301.33,
+      "change_pct": 3.328,
       "currency": "USD",
-      "asof": "2026-12-18T19:44:12+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "asof": "2026-12-18T21:40:32+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "^NDX": {
       "name": "Nasdaq 100",
-      "price": 27766.854,
-      "change_pct": 5.526,
+      "price": 27826.762,
+      "change_pct": 5.754,
       "currency": "USD",
-      "asof": "2026-12-18T19:44:13+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "asof": "2026-12-18T22:15:59+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "^DJI": {
       "name": "Dow Jones",
-      "price": 49664.08,
-      "change_pct": 1.368,
+      "price": 49574.63,
+      "change_pct": 1.185,
       "currency": "USD",
-      "asof": "2026-12-18T19:44:12+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "asof": "2026-12-18T21:40:41+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "^FTSE": {
@@ -35,7 +35,7 @@
       "change_pct": -0.983,
       "currency": "GBP",
       "asof": "2026-12-18T16:35:29+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "^HSI": {
@@ -44,7 +44,7 @@
       "change_pct": -0.993,
       "currency": "HKD",
       "asof": "2026-12-18T08:09:08+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "^STI": {
@@ -53,7 +53,7 @@
       "change_pct": -1.504,
       "currency": "SGD",
       "asof": "2026-12-18T09:20:00+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "^N225": {
@@ -62,7 +62,7 @@
       "change_pct": 3.065,
       "currency": "JPY",
       "asof": "2026-12-18T06:45:03+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "^GDAXI": {
@@ -71,34 +71,34 @@
       "change_pct": 0.59,
       "currency": "EUR",
       "asof": "2026-12-18T17:00:00+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "NVDA": {
       "name": "NVIDIA",
-      "price": 139.235,
-      "change_pct": 9.178,
+      "price": 141.22,
+      "change_pct": 10.735,
       "currency": "USD",
-      "asof": "2026-12-18T19:44:13+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "asof": "2026-12-18T21:00:01+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "AAPL": {
       "name": "Apple",
-      "price": 337.86,
-      "change_pct": -0.233,
+      "price": 337.76,
+      "change_pct": -0.263,
       "currency": "USD",
-      "asof": "2026-12-18T19:44:15+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "asof": "2026-12-18T21:00:00+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "MSFT": {
       "name": "Microsoft",
-      "price": 451.68,
-      "change_pct": 2.676,
+      "price": 452.15,
+      "change_pct": 2.782,
       "currency": "USD",
-      "asof": "2026-12-18T19:44:16+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "asof": "2026-12-18T21:00:01+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "D05.SI": {
@@ -107,7 +107,7 @@
       "change_pct": -4.54,
       "currency": "SGD",
       "asof": "2026-12-18T09:14:10+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "U11.SI": {
@@ -116,43 +116,43 @@
       "change_pct": -0.858,
       "currency": "SGD",
       "asof": "2026-12-18T09:13:45+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "SPY": {
       "name": "S&P 500 ETF",
-      "price": 726.54,
-      "change_pct": 3.013,
+      "price": 727.39,
+      "change_pct": 3.133,
       "currency": "USD",
-      "asof": "2026-12-18T19:44:16+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "asof": "2026-12-18T21:00:00+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "TLT": {
       "name": "Long Treasury ETF",
-      "price": 80.355,
-      "change_pct": -1.742,
+      "price": 80.34,
+      "change_pct": -1.761,
       "currency": "USD",
-      "asof": "2026-12-18T19:44:14+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "asof": "2026-12-18T21:00:00+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "BND": {
       "name": "Total Bond ETF",
-      "price": 70.885,
-      "change_pct": -0.638,
+      "price": 70.87,
+      "change_pct": -0.659,
       "currency": "USD",
-      "asof": "2026-12-18T19:44:13+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "asof": "2026-12-18T21:00:00+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "VTI": {
       "name": "Total Stock ETF",
-      "price": 359.52,
-      "change_pct": 3.198,
+      "price": 359.8,
+      "change_pct": 3.278,
       "currency": "USD",
-      "asof": "2026-12-18T19:44:16+00:00",
-      "fetched_at": "2026-12-18T19:44:13+00:00",
+      "asof": "2026-12-18T21:00:00+00:00",
+      "fetched_at": "2026-12-18T23:39:43+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     }
   }
