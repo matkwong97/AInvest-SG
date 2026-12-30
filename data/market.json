@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:33:21+00:00",
+  "generated_at": "2026-12-30T07:51:47+00:00",
   "successful_refreshes": 17,
   "quotes": {
     "^GSPC": {
@@ -8,7 +8,7 @@
       "change_pct": 0.602,
       "currency": "USD",
       "asof": "2026-12-29T21:36:57+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "^NDX": {
@@ -17,7 +17,7 @@
       "change_pct": -0.51,
       "currency": "USD",
       "asof": "2026-12-29T22:15:59+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "^DJI": {
@@ -26,7 +26,7 @@
       "change_pct": 1.317,
       "currency": "USD",
       "asof": "2026-12-29T21:37:02+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "^FTSE": {
@@ -35,34 +35,34 @@
       "change_pct": 2.44,
       "currency": "GBP",
       "asof": "2026-12-29T16:35:29+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "^HSI": {
       "name": "Hang Seng",
-      "price": 22496.09,
-      "change_pct": 1.266,
+      "price": 22715.92,
+      "change_pct": 2.183,
       "currency": "HKD",
-      "asof": "2026-12-29T08:08:28+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "asof": "2026-12-30T07:36:46+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "^STI": {
       "name": "STI",
-      "price": 4889.53,
-      "change_pct": 2.412,
+      "price": 4878.89,
+      "change_pct": 1.983,
       "currency": "SGD",
-      "asof": "2026-12-29T09:20:00+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "asof": "2026-12-30T07:36:48+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "^N225": {
       "name": "Nikkei 225",
-      "price": 60599.46,
-      "change_pct": -0.026,
+      "price": 61060.46,
+      "change_pct": 0.734,
       "currency": "JPY",
-      "asof": "2026-12-30T00:18:20+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "asof": "2026-12-30T06:45:03+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "^GDAXI": {
@@ -71,7 +71,7 @@
       "change_pct": 4.04,
       "currency": "EUR",
       "asof": "2026-12-29T17:00:00+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "NVDA": {
@@ -80,7 +80,7 @@
       "change_pct": -0.94,
       "currency": "USD",
       "asof": "2026-12-29T21:00:00+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "AAPL": {
@@ -89,7 +89,7 @@
       "change_pct": 0.406,
       "currency": "USD",
       "asof": "2026-12-29T21:00:01+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "MSFT": {
@@ -98,25 +98,25 @@
       "change_pct": 0.671,
       "currency": "USD",
       "asof": "2026-12-29T21:00:01+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "D05.SI": {
       "name": "DBS Group",
-      "price": 62.17,
-      "change_pct": 2.574,
+      "price": 61.87,
+      "change_pct": 2.264,
       "currency": "SGD",
-      "asof": "2026-12-29T09:14:41+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "asof": "2026-12-30T07:41:44+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "U11.SI": {
       "name": "UOB",
-      "price": 34.57,
-      "change_pct": 1.676,
+      "price": 34.45,
+      "change_pct": 1.923,
       "currency": "SGD",
-      "asof": "2026-12-29T09:10:19+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "asof": "2026-12-30T07:41:38+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "SPY": {
@@ -125,7 +125,7 @@
       "change_pct": 0.655,
       "currency": "USD",
       "asof": "2026-12-29T21:00:00+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "TLT": {
@@ -134,7 +134,7 @@
       "change_pct": -0.663,
       "currency": "USD",
       "asof": "2026-12-29T21:00:00+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "BND": {
@@ -143,7 +143,7 @@
       "change_pct": -0.085,
       "currency": "USD",
       "asof": "2026-12-29T21:00:01+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     },
     "VTI": {
@@ -152,7 +152,7 @@
       "change_pct": 0.235,
       "currency": "USD",
       "asof": "2026-12-29T21:00:00+00:00",
-      "fetched_at": "2026-12-30T00:33:21+00:00",
+      "fetched_at": "2026-12-30T07:51:47+00:00",
       "source": "Yahoo Finance chart (best effort; may be delayed)"
     }
   }
